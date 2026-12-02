@@ -6,6 +6,10 @@
     "Bouton « Rechercher une mise à jour »",
     "Données chiffrées sur l'ordinateur, verrouillage automatique"
   ],
-  "telechargements": {},
+  "telechargements": {
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.3.1/mes-finances-0.3.1-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.3.1/mes-finances-0.3.1-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.3.1/mes-finances-0.3.1-mac-intel.dmg"
+  },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
