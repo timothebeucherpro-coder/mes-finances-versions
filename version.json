@@ -1,19 +1,15 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "date": "2026-12-02",
   "notes": [
-    "Tableau de bord, Budget et cashflow, Patrimoine",
-    "Classement automatique des opérations, corrections et règles apprises",
-    "Virements entre ses comptes exclus du budget",
-    "Répartition Besoins / Envies / Épargne modifiable (50/30/20 ou autre)",
-    "Menu en deux blocs : analyses, puis gestion",
-    "Avertissements « À valider » dans l'import, retirés une fois validés",
-    "Fenêtre d'avertissement quand un document est déjà importé"
+    "« Rechercher une mise à jour » fonctionne derrière un antivirus ou un réseau filtré (certificats du système)",
+    "En cas d'échec, le message indique la cause (certificat, délai, pas de connexion)",
+    "Rappel 0.5 : Tableau de bord, Budget et cashflow, Patrimoine, classement automatique, répartition modifiable"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.0/mes-finances-0.5.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.0/mes-finances-0.5.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.0/mes-finances-0.5.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.1/mes-finances-0.5.1-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.1/mes-finances-0.5.1-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.1/mes-finances-0.5.1-mac-intel.dmg"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
