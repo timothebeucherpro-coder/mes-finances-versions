@@ -1,15 +1,17 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "date": "2026-12-03",
   "notes": [
-    "Nouveau style « cockpit » avec la police Sora, thème sombre par défaut (le clair reste dans Réglages)",
-    "Tableau de bord : petites courbes sur 6 mois et anneaux pour la règle 50/30/20",
-    "Placements regroupés par enveloppe, cours à jour sur demande, bilan PDF du mois",
-    "Sauvegarde automatique chiffrée dans ton Google Drive",
-    "Classer plusieurs opérations d'un coup, classement qui apprend de tes corrections"
+    "Nouvelle icône d'application et écran de lancement : la fenêtre s'ouvre tout de suite",
+    "La fenêtre retrouve sa taille et sa place d'une ouverture à l'autre",
+    "Correction : le bilan PDF fonctionne aussi dans l'application installée",
+    "Style « cockpit » avec la police Sora, thème sombre par défaut (le clair reste dans Réglages)",
+    "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.13.0/mes-finances-0.13.0-windows.exe"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.14.0/mes-finances-0.14.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.14.0/mes-finances-0.14.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.14.0/mes-finances-0.14.0-mac-intel.dmg"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
