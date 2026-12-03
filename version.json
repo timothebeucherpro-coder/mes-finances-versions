@@ -1,15 +1,15 @@
 {
-  "version": "0.5.1",
-  "date": "2026-12-02",
+  "version": "0.13.0",
+  "date": "2026-12-03",
   "notes": [
-    "« Rechercher une mise à jour » fonctionne derrière un antivirus ou un réseau filtré (certificats du système)",
-    "En cas d'échec, le message indique la cause (certificat, délai, pas de connexion)",
-    "Rappel 0.5 : Tableau de bord, Budget et cashflow, Patrimoine, classement automatique, répartition modifiable"
+    "Nouveau style « cockpit » avec la police Sora, thème sombre par défaut (le clair reste dans Réglages)",
+    "Tableau de bord : petites courbes sur 6 mois et anneaux pour la règle 50/30/20",
+    "Placements regroupés par enveloppe, cours à jour sur demande, bilan PDF du mois",
+    "Sauvegarde automatique chiffrée dans ton Google Drive",
+    "Classer plusieurs opérations d'un coup, classement qui apprend de tes corrections"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.1/mes-finances-0.5.1-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.1/mes-finances-0.5.1-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.5.1/mes-finances-0.5.1-mac-intel.dmg"
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.13.0/mes-finances-0.13.0-windows.exe"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
