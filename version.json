@@ -1,7 +1,9 @@
 {
-  "version": "0.14.0",
+  "version": "0.16.0",
   "date": "2026-12-03",
   "notes": [
+    "Pied de page et pages d'information : mentions légales, CGU, confidentialité, cookies, sécurité, licences",
+    "Mise à jour en un clic : « Installer et relancer » télécharge, vérifie, installe et rouvre l'application",
     "Nouvelle icône d'application et écran de lancement : la fenêtre s'ouvre tout de suite",
     "La fenêtre retrouve sa taille et sa place d'une ouverture à l'autre",
     "Correction : le bilan PDF fonctionne aussi dans l'application installée",
@@ -9,9 +11,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.14.0/mes-finances-0.14.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.14.0/mes-finances-0.14.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.14.0/mes-finances-0.14.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.16.0/mes-finances-0.16.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.16.0/mes-finances-0.16.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.16.0/mes-finances-0.16.0-mac-intel.dmg"
+  },
+  "empreintes": {
+    "mac-intel": "595fee7714873510baaa77327e6a3fafddef1bfd2c82e1b6151ceff8305e09ab",
+    "windows": "259833c48e35fcabe1bc99e8dd9bdda6c5e16482f2f1e9c0b60847cf9a276323",
+    "mac-apple": "595fee7714873510baaa77327e6a3fafddef1bfd2c82e1b6151ceff8305e09ab"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
