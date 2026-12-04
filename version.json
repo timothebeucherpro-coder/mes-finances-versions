@@ -1,7 +1,9 @@
 {
-  "version": "0.18.0",
+  "version": "0.18.2",
   "date": "2026-12-04",
   "notes": [
+    "Simulateur d'épargne : bouton « Calculer » (ou touche Entrée) et bouton « Valeurs proposées »",
+    "Bilans PDF : graphe corrigé quand un mois a des revenus négatifs, tableaux alignés sur les titres",
     "Récap fiscal par pays (France, Suisse) : impôt estimé, cases de la déclaration, flat tax ou barème, impôt anticipé suisse",
     "Nouvelle fiche « Ma situation fiscale » dans Réglages",
     "Nouvel onglet Outils : simulateur d'épargne, calendrier du mois avec solde prévu, récap fiscal annuel, export Excel et PDF de l'année",
@@ -14,14 +16,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.18.0/mes-finances-0.18.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.18.0/mes-finances-0.18.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.18.0/mes-finances-0.18.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.18.2/mes-finances-0.18.2-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.18.2/mes-finances-0.18.2-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.18.2/mes-finances-0.18.2-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "780f256af3bf65187b6f899c4ec7a67192dda77ff22d02f463db0e16565000ff",
-    "windows": "fc8f8d7b446a2c745a742a9a4959473d9fcf2993cb63a9ab726a156133a20731",
-    "mac-apple": "780f256af3bf65187b6f899c4ec7a67192dda77ff22d02f463db0e16565000ff"
+    "mac-intel": "b0bb82e0157a686183e55a15fc4b525c93c1f90f69264e317b8904d91e69ae78",
+    "windows": "50c0ea9fa8fd87c701a1af9da8ef1847c23119385b35dc93e8ea86f4a5ec725d",
+    "mac-apple": "b0bb82e0157a686183e55a15fc4b525c93c1f90f69264e317b8904d91e69ae78"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
