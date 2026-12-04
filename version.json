@@ -1,5 +1,5 @@
 {
-  "version": "0.19.0",
+  "version": "0.19.1",
   "date": "2026-12-04",
   "notes": [
     "Correction : « Internal Server Error » sur toutes les pages, causé par une nouvelle version d'un composant",
@@ -18,14 +18,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.0/mes-finances-0.19.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.0/mes-finances-0.19.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.0/mes-finances-0.19.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.1/mes-finances-0.19.1-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.1/mes-finances-0.19.1-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.1/mes-finances-0.19.1-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "845f4cf2bf865e3900559ea8757a0564be9e780997e81a1d436d6e1bc044f12b",
-    "windows": "ac5b3dc3c016329de0a3d5f1f8758e72be706b73a6c77c32831aa6b0d40ee88b",
-    "mac-apple": "845f4cf2bf865e3900559ea8757a0564be9e780997e81a1d436d6e1bc044f12b"
+    "mac-intel": "e8af65a573cb80eacf9cab17916bf5337b9755f7343160bfd75579c4a36571c6",
+    "windows": "98e2d2c25ad14266b01b7fa8b4778465506473af9caa11dac00891c734889b37",
+    "mac-apple": "e8af65a573cb80eacf9cab17916bf5337b9755f7343160bfd75579c4a36571c6"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
