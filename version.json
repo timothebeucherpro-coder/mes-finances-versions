@@ -1,7 +1,9 @@
 {
-  "version": "0.19.2",
-  "date": "2026-12-04",
+  "version": "0.22.0",
+  "date": "2026-12-08",
   "notes": [
+    "Accès depuis ton iPhone ou ton iPad par le Wi-Fi de la maison (Réglages › Sécurité, éteint par défaut) : connexion chiffrée, association par QR code, icône sur l'écran d'accueil",
+    "Affichage téléphone : barre d'onglets en bas, menu « Plus », opérations en cartes",
     "Correction : « Internal Server Error » sur toutes les pages, causé par une nouvelle version d'un composant",
     "Mise à jour : l'application se ferme bien aussi quand elle s'affiche dans le navigateur ; message clair au lieu de « Internal Server Error » si ses fichiers ont été remplacés pendant qu'elle tournait",
     "Simulateur d'épargne : bouton « Calculer » (ou touche Entrée) et bouton « Valeurs proposées »",
@@ -18,14 +20,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.2/mes-finances-0.19.2-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.2/mes-finances-0.19.2-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.19.2/mes-finances-0.19.2-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.22.0/mes-finances-0.22.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.22.0/mes-finances-0.22.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.22.0/mes-finances-0.22.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "5b9d9183c8290543acf7ed91968d179ccaf986aeb79783e71fbbd6fd9ca4dbbb",
-    "windows": "fefe8c814310f43f16806ee35912266798cb6bc42921b8a97cbb2cc40c950463",
-    "mac-apple": "5b9d9183c8290543acf7ed91968d179ccaf986aeb79783e71fbbd6fd9ca4dbbb"
+    "mac-intel": "014307a14849b755350e50e800613aa9f576aaaff0b6e314cc9c6f0dd005c46d",
+    "windows": "8c7067cc3fec29ed6e88b77df7519f2a29a7b6dd25c9bff715b6f90915e04184",
+    "mac-apple": "014307a14849b755350e50e800613aa9f576aaaff0b6e314cc9c6f0dd005c46d"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
