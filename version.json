@@ -1,5 +1,5 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "date": "2026-12-09",
   "notes": [
     "Accès depuis ton iPhone ou ton iPad par le Wi-Fi de la maison (Réglages › Sécurité, éteint par défaut) : connexion chiffrée, association par QR code, icône sur l'écran d'accueil",
@@ -20,14 +20,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.24.0/mes-finances-0.24.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.24.0/mes-finances-0.24.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.24.0/mes-finances-0.24.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.25.0/mes-finances-0.24.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.25.0/mes-finances-0.24.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.25.0/mes-finances-0.24.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "7d4433a31a90320d27cddc3eb27a4f6564f41dd614ec9f482fb35f7d43b18ffb",
-    "windows": "4ce89a16acfd11ccb401f89e97fdbc6f1c5233aeacfaa67a1db9dc897be00006",
-    "mac-apple": "7d4433a31a90320d27cddc3eb27a4f6564f41dd614ec9f482fb35f7d43b18ffb"
+    "mac-intel": "14ceb89a0a10e8349d4bf3f263cc31bc8ab006c98e073e425a313ec9f4de2bba",
+    "windows": "194adc9a5f9a897d2a2759fa80c5a26cd3d62c6028bae785dcc4c0cf2638e250",
+    "mac-apple": "14ceb89a0a10e8349d4bf3f263cc31bc8ab006c98e073e425a313ec9f4de2bba"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
