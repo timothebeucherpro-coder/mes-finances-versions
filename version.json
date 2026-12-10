@@ -1,7 +1,14 @@
 {
-  "version": "0.26.1",
-  "date": "2026-12-09",
+  "version": "0.27.0",
+  "date": "2026-12-10",
   "notes": [
+    "Opérations : ajoute une précision (« Hugo m'avait payé un verre ») et la personne concernée ; la recherche les retrouve",
+    "Remboursement d'un proche : classe l'argent reçu dans le poste de la dépense (ex. Restaurants et sorties), il vient la réduire au lieu de compter comme une entrée",
+    "Le nom d'une personne est proposé quand il apparaît dans un virement ; nouvel onglet Entre proches › Échanges (envoyé et reçu par personne)",
+    "Débit et crédit du même montant entre deux de tes comptes : les deux opérations sont liées, l'appli propose (virement entre tes comptes ou épargne) et tu choisis, ou « ce n'est pas lié »",
+    "Mes documents : vue par compte, un clic ouvre tous les relevés du compte, du plus récent au plus ancien",
+    "Épargne détaillée : nouveaux postes Épargne de précaution, Bourse (actions et ETF), Immobilier, Cryptos et Private equity ; livrets, Trade Republic, cryptos (Bitstack ou sur Trade Republic), Bricks et Fundora s'y rangent d'eux-mêmes",
+    "Les libellés écrits tout en capitales s'affichent avec une majuscule au début puis en minuscules (les sigles comme SNCF ou EDF restent en capitales)",
     "Mac : ouvre l'application avec Touch ID (Réglages › Sécurité et sauvegarde › Ouvrir avec Touch ID) ; ton mot de passe et ton code de secours marchent toujours",
     "Nouveau menu en 8 entrées (Suivre, Construire, Gérer) : Opérations réunit Transactions et À classer, Documents réunit Importer et Mes documents, chaque écran a ses onglets",
     "Budget : nouvel onglet Prélèvements (calendrier du mois et abonnements) ; nouvel écran Entre proches (prêts et dépenses partagées)",
@@ -28,14 +35,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.26.1/mes-finances-0.26.1-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.26.1/mes-finances-0.26.1-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.26.1/mes-finances-0.26.1-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.27.0/mes-finances-0.27.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.27.0/mes-finances-0.27.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.27.0/mes-finances-0.27.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "7d90179fba15d6d01a0f8b9438acbc49275d5c492749c445cd97377398e7db49",
-    "windows": "357b004f7d16404ab139ead72859312e4760c69187b5086565edc28bd07666c1",
-    "mac-apple": "7d90179fba15d6d01a0f8b9438acbc49275d5c492749c445cd97377398e7db49"
+    "mac-intel": "677488751c74f2091b03c8122e190aadc7d48df18b98c6633b585757b002b3d1",
+    "windows": "8f43fcfd5ef4f913de4d9db10d32d0e1ba365459030f7aa475f180ba1782de65",
+    "mac-apple": "677488751c74f2091b03c8122e190aadc7d48df18b98c6633b585757b002b3d1"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
