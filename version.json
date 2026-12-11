@@ -1,7 +1,16 @@
 {
-  "version": "0.27.1",
-  "date": "2026-12-10",
+  "version": "0.28.0",
+  "date": "2026-12-11",
   "notes": [
+    "Corrections après la revue complète de l'appli :",
+    "Plus de fausse alerte « Écart de solde » : une simple remarque sur un relevé (fichier qui ne donne que le solde du jour, opération en attente) n'est plus présentée comme un écart, et l'alerte d'un écart expliqué disparaît une fois le relevé validé",
+    "Revolut : les recharges « Top-Up by… » sont des virements entre tes comptes (plus de fausse entrée d'argent) ; un retrait au distributeur va dans Retraits d'espèces et ses frais à part dans Frais bancaires",
+    "« vs mois précédent » n'est plus affiché quand un compte a un relevé d'un côté et pas de l'autre (fini les « Dépenses −58 % » dus à un relevé manquant)",
+    "Patrimoine : « + … depuis janvier » ne compte plus comme un gain l'argent d'un compte importé plus tard",
+    "Prévisionnel : il porte sur le mois en cours dès que ton salaire de fin de mois y est rattaché, et prévient quand tes dernières dépenses ne sont pas encore importées",
+    "Calendrier des prélèvements : le « par jour » devient « Sans passer à découvert » et explique sa différence avec le budget ; un prélèvement dont la date est passée mais absent de tes relevés est marqué « pas encore importé »",
+    "Téléphone : calendrier lisible (soldes abrégés en k€), diagramme de cashflow à faire glisser de côté, tableau des abonnements qui défile au lieu d'être coupé",
+    "Tableau de bord : « Où part ton argent » regroupe les petits postes en « N autres postes » (le total fait bien 100 %) ; Opérations : colonne Compte réalignée",
     "Patrimoine : « Évolution de tes comptes » montre une zone par compte, empilées mois par mois (le haut donne le total), comme dans Budget et cashflow",
     "Opérations : ajoute une précision (« Hugo m'avait payé un verre ») et la personne concernée ; la recherche les retrouve",
     "Remboursement d'un proche : classe l'argent reçu dans le poste de la dépense (ex. Restaurants et sorties), il vient la réduire au lieu de compter comme une entrée",
@@ -36,14 +45,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.27.1/mes-finances-0.27.1-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.27.1/mes-finances-0.27.1-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.27.1/mes-finances-0.27.1-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.0/mes-finances-0.28.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.0/mes-finances-0.28.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.0/mes-finances-0.28.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "8d15aeef2f55b0a7408f2a765097bfc99418be628bb63bac10937c77f2750700",
-    "windows": "1af62e973201afab0e87c30954839d484c5f41d2e6fa98564912b57309179cae",
-    "mac-apple": "8d15aeef2f55b0a7408f2a765097bfc99418be628bb63bac10937c77f2750700"
+    "mac-intel": "7ecabb0797d61db5fa716ccd0d51f2e396a72042f3052224fd948617dbcdd99b",
+    "windows": "a2aabfd05677d3e72d309474e61751fea033f455dcb8a835dfd97d924db6da6f",
+    "mac-apple": "7ecabb0797d61db5fa716ccd0d51f2e396a72042f3052224fd948617dbcdd99b"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
