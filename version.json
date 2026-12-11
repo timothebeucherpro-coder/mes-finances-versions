@@ -1,7 +1,12 @@
 {
-  "version": "0.28.0",
+  "version": "0.28.4",
   "date": "2026-12-11",
   "notes": [
+    "Nouveau poste « Argent gardé pour un proche » (hors budget) : les virements notés « argent papa » ou « argent maman » s'y rangent seuls ; Entre proches › Argent gardé montre ce que tu gardes pour chacun, et ce montant est retiré de ton patrimoine",
+    "Relevé Trade Republic classé d'après le libellé de chaque ligne : un paiement en devise est reconnu par le nom du marchand (tes règles s'appliquent aux achats suivants), Saveback et parrainage vont dans Autres entrées, les dividendes du PEA dans Intérêts et dividendes, l'argent ajouté depuis un autre de tes comptes dans Virement entre mes comptes",
+    "Diagramme de cashflow plus fluide et plus lisible : il glisse en douceur d'une période à l'autre au lieu de se redessiner d'un coup, les rubans prennent la couleur de leur destination (Besoins, Envies, Épargne…), chaque groupe se place en face de ses postes, les tout petits postes sont regroupés et le survol montre la part du total et du groupe",
+    "Google Drive : si ton Drive n'est pas trouvé, l'appli dit pourquoi (application Google Drive pour ordinateur pas installée, pas connectée, ou accès refusé par le Mac) avec le lien de téléchargement et un bouton « Réessayer »",
+    "Google Drive est aussi trouvé en mode « dupliquer les fichiers », dans l'ancien dossier « Google Drive » et quand Drive est dans une autre langue",
     "Corrections après la revue complète de l'appli :",
     "Plus de fausse alerte « Écart de solde » : une simple remarque sur un relevé (fichier qui ne donne que le solde du jour, opération en attente) n'est plus présentée comme un écart, et l'alerte d'un écart expliqué disparaît une fois le relevé validé",
     "Revolut : les recharges « Top-Up by… » sont des virements entre tes comptes (plus de fausse entrée d'argent) ; un retrait au distributeur va dans Retraits d'espèces et ses frais à part dans Frais bancaires",
@@ -45,14 +50,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.0/mes-finances-0.28.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.0/mes-finances-0.28.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.0/mes-finances-0.28.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.4/mes-finances-0.28.4-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.4/mes-finances-0.28.4-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.28.4/mes-finances-0.28.4-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "7ecabb0797d61db5fa716ccd0d51f2e396a72042f3052224fd948617dbcdd99b",
-    "windows": "a2aabfd05677d3e72d309474e61751fea033f455dcb8a835dfd97d924db6da6f",
-    "mac-apple": "7ecabb0797d61db5fa716ccd0d51f2e396a72042f3052224fd948617dbcdd99b"
+    "mac-intel": "07515410f8d73029a39a60ea725151decb4854e7d91e0d3e5dd937acbb221208",
+    "windows": "801f51be275074fa3d39140644b0b05426177cb623ff0b7af54e39f89308f69a",
+    "mac-apple": "07515410f8d73029a39a60ea725151decb4854e7d91e0d3e5dd937acbb221208"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
