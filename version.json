@@ -1,7 +1,9 @@
 {
-  "version": "0.30.0",
+  "version": "0.30.1",
   "date": "2026-12-15",
   "notes": [
+    "Le style « Noir épuré » s'affiche une fois en thème sombre, même si tu étais en thème clair (tu peux revenir au clair dans Réglages › Apparence)",
+    "Après une mise à jour, le nouveau style et les nouveautés s'affichent tout de suite (la fenêtre ne garde plus l'ancienne version de l'écran en mémoire)",
     "Nouveau style « Noir épuré » : fond noir pur, police Inter, cartes à plat, boutons en pilule ; vert pour les hausses, rose pour les baisses, l'orange reste réservé aux alertes",
     "Les onglets de chaque page deviennent ses gros titres (par exemple Répartition, Cashflow, Par poste, Prélèvements dans le Budget) ; le menu de gauche reste en place quand on fait défiler",
     "Accueil : ton patrimoine net en grand avec une courbe épurée (6 mois, 1 an, 3 ans ou depuis le début) ; glisse la souris ou le doigt sur la courbe pour lire le montant de chaque mois ; en dessous, tes comptes avec leur petite courbe sur 12 mois",
@@ -55,14 +57,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.30.0/mes-finances-0.30.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.30.0/mes-finances-0.30.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.30.0/mes-finances-0.30.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.30.1/mes-finances-0.30.1-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.30.1/mes-finances-0.30.1-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.30.1/mes-finances-0.30.1-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "3d75fcdff80eb3af3227f66e3affc3693d5e8cc77d7d2da8aa6c2659d1dbf0b7",
-    "windows": "8464f54e90d5651abedd225e81b4679a8bb164864beab2b3e01b68b5a71d3350",
-    "mac-apple": "3d75fcdff80eb3af3227f66e3affc3693d5e8cc77d7d2da8aa6c2659d1dbf0b7"
+    "mac-intel": "8b2371bd1a094d13b9b5926975017c13acd7b5009a477162aec21c16a35adbaa",
+    "windows": "ed1952f00cc942dcbe76ca9aed9fd8780765c35c034e353d6b243086299fdc23",
+    "mac-apple": "8b2371bd1a094d13b9b5926975017c13acd7b5009a477162aec21c16a35adbaa"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
