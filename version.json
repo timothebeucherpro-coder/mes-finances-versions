@@ -1,5 +1,5 @@
 {
-  "version": "0.32.0",
+  "version": "0.32.1",
   "date": "2026-12-15",
   "notes": [
     "L'appli reprend la maquette « Noir épuré » : menu de gauche en simple liste avec une icône par page, ton profil dans un rond en haut à droite (alertes, thème, déconnexion), et en bas deux boutons « Rechercher » et l'action de la page (importer un relevé, modifier le budget…)",
@@ -63,14 +63,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.0/mes-finances-0.32.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.0/mes-finances-0.32.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.0/mes-finances-0.32.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.1/mes-finances-0.32.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.1/mes-finances-0.32.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.1/mes-finances-0.32.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "4181021ccdc23392d8c1893d7645b12b2421d8f962c7259ba24bb1efc66832cb",
-    "windows": "f529fa6c3eb97f9b97dcea4b8a30f58a2e2ee8f64081e4c731d910848702e742",
-    "mac-apple": "4181021ccdc23392d8c1893d7645b12b2421d8f962c7259ba24bb1efc66832cb"
+    "mac-intel": "5dad2393dd2d149dc789bea09104a8434dc2cbfca258a550f0f513712fc69c3d",
+    "windows": "7ec4acd7a6ce980b872a0b5fd7831336a8eefa9157ad921102789792527b3560",
+    "mac-apple": "5dad2393dd2d149dc789bea09104a8434dc2cbfca258a550f0f513712fc69c3d"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
