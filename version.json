@@ -1,6 +1,6 @@
 {
   "version": "0.29.2",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "notes": [
     "Application plus légère : environ 17 Mo de moins sur le disque (des parties de bibliothèques jamais utilisées sont retirées) et un installeur plus compressé ; le journal des erreurs ne grossit plus sans fin",
     "Nouveau poste « Argent gardé pour un proche » (hors budget) : les virements notés « argent papa » ou « argent maman » s'y rangent seuls ; Entre proches › Argent gardé montre ce que tu gardes pour chacun, et ce montant est retiré de ton patrimoine",
@@ -51,10 +51,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.29.2/mes-finances-0.29.2-windows.exe"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.29.2/mes-finances-0.29.2-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.29.2/mes-finances-0.29.2-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.29.2/mes-finances-0.29.2-mac-intel.dmg"
   },
   "empreintes": {
-    "windows": "372007a4560e1a4ca2709d849b3c366138b7e10ebef7663d942531fd51d9e632"
+    "mac-intel": "b9aa90b1d1d5d755df89f8a6c868150e5846b632458f142cb4e0a2183de6ee06",
+    "windows": "372007a4560e1a4ca2709d849b3c366138b7e10ebef7663d942531fd51d9e632",
+    "mac-apple": "b9aa90b1d1d5d755df89f8a6c868150e5846b632458f142cb4e0a2183de6ee06"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
