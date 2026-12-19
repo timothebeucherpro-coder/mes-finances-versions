@@ -1,7 +1,17 @@
 {
-  "version": "0.34.0",
+  "version": "0.37.0",
   "date": "2026-12-19",
   "notes": [
+    "Langue de l'appli : à la création du compte, tu choisis le français ou l'anglais (proposé d'après la langue de l'ordinateur). La langue est propre à chaque profil, l'écran de connexion la reprend, et tu peux la changer dans Réglages › Langue et apparence. Les montants et les dates suivent aussi la langue (€1,234.56 en anglais)",
+    "Langue des relevés : à l'import, l'appli reconnaît la langue du document (français, anglais, allemand, espagnol, italien, néerlandais, portugais) et te la montre dans « À valider ». Tu la confirmes ou tu la corriges ; une fois confirmée, les mots de cette langue servent à classer les opérations (Salary, Rent, Miete…)",
+    "Glisse un relevé n'importe où dans la fenêtre (accueil, budget…) : il est importé, et la fenêtre d'import montre tout de suite le budget du mois qu'il couvre (entrées, dépenses, reste, postes où l'argent est parti) avec un bouton « Voir mon budget »",
+    "Essayer sans rien importer : « Essayer avec des données d'exemple » remplit l'appli avec trois mois d'un compte fictif ; un bandeau le rappelle, « Retirer l'exemple » l'efface, et il part tout seul au premier vrai relevé importé",
+    "Plus de banques reconnues dans les exports CSV : Société Générale, BNP Paribas, Caisse d'Épargne et Banque Populaire, Crédit Mutuel et CIC, Fortuneo, N26 et Wise, en plus de BoursoBank, Revolut, Crédit Agricole et La Banque Postale ; la liste est sous la zone d'import",
+    "Un relevé n'est pas lu ? « Signaler ce relevé » prépare une fiche anonyme (chiffres et noms masqués) que tu relis avant de l'envoyer par e-mail ou de la copier ; le fichier lui-même reste sur ton ordinateur",
+    "Résumé du mois (Budget › Résumé du mois, et en une phrase sur l'accueil) : « Tu as dépensé 230 € de moins qu'en octobre », ce que tu as gardé sur tes revenus, l'écart avec ta moyenne des 6 mois d'avant, les postes qui ont le plus augmenté ou baissé, les plafonds dépassés, les prélèvements nouveaux ou plus chers, tes plus grosses dépenses et l'avancée de tes objectifs ; flèches pour remonter les mois",
+    "Nouvelles alertes dans la cloche : prélèvement inhabituel (un créancier jamais vu, un prélèvement bien plus cher que d'habitude, ou passé deux fois dans le mois), poste qui dépasserait son plafond à ce rythme avant la fin du mois, objectif atteint ou en retard sur son échéance (en plus du plafond dépassé et de l'abonnement qui augmente)",
+    "Objectifs d'épargne : une jauge pour chacun, ce qu'il reste à mettre de côté et combien par mois pour tenir l'échéance ; idées en un clic (matelas de sécurité calculé sur 3 mois de tes dépenses, vacances 5 000 €, apport…) ; « Mettre de côté maintenant » pour un objectif suivi à la main ; tes objectifs en jauges sur l'accueil",
+    "« Moi » passe sur la lettre de ton profil (le rond en haut) : un clic ouvre ta page Moi (profil, parcours et salaires), avec en haut les raccourcis Alertes, Thème et Déconnexion. L'entrée « Moi » disparaît de la liste des Réglages",
     "Placements : une petite courbe pour chaque position (Trade Republic, Bitstack…) sur les 7 derniers jours ou le dernier mois, au choix ; elle se remplit quand tu cliques sur « Mettre à jour les cours »",
     "Accueil refait : ton patrimoine net et sa courbe, puis « Où est ton patrimoine » (comptes courants, épargne, investissements, biens, dettes, avec le détail de chaque compte et placement), puis le récapitulatif du mois dernier : ce que tu as dépensé, ton salaire et tes revenus, tes autres entrées à part, et les postes où ton argent est parti. Le guide « Premiers pas » n'y prend plus qu'une petite pastille (il reste complet dans Réglages)",
     "Patrimoine : la vue d'ensemble montre la même répartition par famille, qui s'additionne exactement au patrimoine net (avant, Bricks et Bitstack apparaissaient à la fois dans « Comptes » et dans « Placements ») ; l'argent gardé pour un proche reste hors patrimoine et c'est écrit",
@@ -69,14 +79,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.34.0/mes-finances-0.34.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.34.0/mes-finances-0.34.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.34.0/mes-finances-0.34.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.0/mes-finances-0.37.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.0/mes-finances-0.37.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.0/mes-finances-0.37.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "8013a00af0cf345100c6a80a8f57b01538f52c5bfd050a4a95f513b685dc1972",
-    "windows": "59c62141d94d0b9a1711e4eea732586b0f1ad397852aa735736a2d91057dfb6c",
-    "mac-apple": "8013a00af0cf345100c6a80a8f57b01538f52c5bfd050a4a95f513b685dc1972"
+    "mac-intel": "63aac2ff0ced5767cd9afa12d1362a1fc8a7a22401e65e29de9bf9cf4bc1a07d",
+    "windows": "ccc27be2a0f0c49a8124746709ac2f2e33e76c3a407b18d768ac8a78fd27572c",
+    "mac-apple": "63aac2ff0ced5767cd9afa12d1362a1fc8a7a22401e65e29de9bf9cf4bc1a07d"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
