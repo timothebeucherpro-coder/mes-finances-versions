@@ -1,7 +1,13 @@
 {
-  "version": "0.32.1",
-  "date": "2026-12-15",
+  "version": "0.34.0",
+  "date": "2026-12-19",
   "notes": [
+    "Placements : une petite courbe pour chaque position (Trade Republic, Bitstack…) sur les 7 derniers jours ou le dernier mois, au choix ; elle se remplit quand tu cliques sur « Mettre à jour les cours »",
+    "Accueil refait : ton patrimoine net et sa courbe, puis « Où est ton patrimoine » (comptes courants, épargne, investissements, biens, dettes, avec le détail de chaque compte et placement), puis le récapitulatif du mois dernier : ce que tu as dépensé, ton salaire et tes revenus, tes autres entrées à part, et les postes où ton argent est parti. Le guide « Premiers pas » n'y prend plus qu'une petite pastille (il reste complet dans Réglages)",
+    "Patrimoine : la vue d'ensemble montre la même répartition par famille, qui s'additionne exactement au patrimoine net (avant, Bricks et Bitstack apparaissaient à la fois dans « Comptes » et dans « Placements ») ; l'argent gardé pour un proche reste hors patrimoine et c'est écrit",
+    "Salaire et autres entrées bien séparés : un poste créé sous « Revenus » pour des ventes (Vinted…), des cadeaux d'anniversaire ou l'argent d'amis passe dans « Autres entrées » (hors revenus) ; un nouveau poste pour de l'argent reçu se range par défaut dans « Autres entrées » ; dans le diagramme du budget, les autres entrées sont en or, sous les revenus",
+    "Correction : sur Mac, la fenêtre pouvait continuer d'afficher l'ancienne interface après une mise à jour (l'ancienne page était gardée en mémoire). L'appli efface maintenant cette mémoire à chaque nouvelle version et ouvre toujours la page de la version installée",
+    "L'écran de connexion passe lui aussi au style « Noir épuré » (fond noir, bouton pilule), et l'appli s'ouvre directement en noir même si ton Mac est en apparence claire",
     "L'appli reprend la maquette « Noir épuré » : menu de gauche en simple liste avec une icône par page, ton profil dans un rond en haut à droite (alertes, thème, déconnexion), et en bas deux boutons « Rechercher » et l'action de la page (importer un relevé, modifier le budget…)",
     "Accueil : ton patrimoine net en grand, sa courbe sur le mois, 30 jours, 6 mois, l'année ou depuis le début, trois repères (plus forte progression, reste à dépenser, à vérifier), tes comptes en colonnes (solde, ce mois, évolution), le relevé à valider et tes prochains prélèvements",
     "Budget › Répartition : ce qu'il te reste à dépenser en grand, la courbe de tes dépenses du mois face au rythme prévu, chaque poste avec sa barre et ce qu'il reste, puis tes dernières opérations",
@@ -63,14 +69,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.1/mes-finances-0.32.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.1/mes-finances-0.32.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.32.1/mes-finances-0.32.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.34.0/mes-finances-0.34.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.34.0/mes-finances-0.34.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.34.0/mes-finances-0.34.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "5dad2393dd2d149dc789bea09104a8434dc2cbfca258a550f0f513712fc69c3d",
-    "windows": "7ec4acd7a6ce980b872a0b5fd7831336a8eefa9157ad921102789792527b3560",
-    "mac-apple": "5dad2393dd2d149dc789bea09104a8434dc2cbfca258a550f0f513712fc69c3d"
+    "mac-intel": "8013a00af0cf345100c6a80a8f57b01538f52c5bfd050a4a95f513b685dc1972",
+    "windows": "59c62141d94d0b9a1711e4eea732586b0f1ad397852aa735736a2d91057dfb6c",
+    "mac-apple": "8013a00af0cf345100c6a80a8f57b01538f52c5bfd050a4a95f513b685dc1972"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
