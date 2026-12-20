@@ -1,6 +1,6 @@
 {
-  "version": "0.37.0",
-  "date": "2026-12-19",
+  "version": "0.37.2",
+  "date": "2026-12-20",
   "notes": [
     "Langue de l'appli : à la création du compte, tu choisis le français ou l'anglais (proposé d'après la langue de l'ordinateur). La langue est propre à chaque profil, l'écran de connexion la reprend, et tu peux la changer dans Réglages › Langue et apparence. Les montants et les dates suivent aussi la langue (€1,234.56 en anglais)",
     "Langue des relevés : à l'import, l'appli reconnaît la langue du document (français, anglais, allemand, espagnol, italien, néerlandais, portugais) et te la montre dans « À valider ». Tu la confirmes ou tu la corriges ; une fois confirmée, les mots de cette langue servent à classer les opérations (Salary, Rent, Miete…)",
@@ -79,14 +79,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.0/mes-finances-0.37.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.0/mes-finances-0.37.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.0/mes-finances-0.37.0-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.2/mes-finances-0.37.2-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.2/mes-finances-0.37.2-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.2/mes-finances-0.37.2-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "63aac2ff0ced5767cd9afa12d1362a1fc8a7a22401e65e29de9bf9cf4bc1a07d",
-    "windows": "ccc27be2a0f0c49a8124746709ac2f2e33e76c3a407b18d768ac8a78fd27572c",
-    "mac-apple": "63aac2ff0ced5767cd9afa12d1362a1fc8a7a22401e65e29de9bf9cf4bc1a07d"
+    "mac-intel": "bcdecf0e8beaf9b470dfcbe755497cf47a6cf5c77fb2eb218d4326b5f619cca2",
+    "windows": "884fe0969440c4fde9f4f61ef6064cb7bd3c8ce63b06f10928ea56e87ea0802d",
+    "mac-apple": "bcdecf0e8beaf9b470dfcbe755497cf47a6cf5c77fb2eb218d4326b5f619cca2"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
