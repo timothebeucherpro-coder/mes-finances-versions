@@ -1,7 +1,10 @@
 {
-  "version": "0.37.2",
+  "version": "0.37.4",
   "date": "2026-12-20",
   "notes": [
+    "Argent de tes parents : dans Entre proches › Argent gardé, note une fois le nom de tes parents tel qu'il apparaît sur tes relevés. L'appli trie leurs virements : ce qui est parti sur un livret (directement ou dans les 10 jours) est proposé en « Argent gardé » pour eux ; ce qui est resté sur ton compte courant (loyer, courses…) est proposé en « Aide de mes parents », à toi. Tu acceptes ligne par ligne ou tout d'un coup",
+    "Patrimoine : l'argent gardé pour tes proches a sa propre ligne « Argent de tes proches », avec le montant de chacun ; tes comptes gardent leur vrai solde. Que cet argent soit sur un livret ou investi, il est retiré une seule fois, et en entier",
+    "Correction : « Tu gardes » ne s'affiche plus en négatif quand de l'argent est rendu sans montant de départ noté ; l'appli indique les euros « sortis de trop » et t'invite à noter le montant de départ",
     "Langue de l'appli : à la création du compte, tu choisis le français ou l'anglais (proposé d'après la langue de l'ordinateur). La langue est propre à chaque profil, l'écran de connexion la reprend, et tu peux la changer dans Réglages › Langue et apparence. Les montants et les dates suivent aussi la langue (€1,234.56 en anglais)",
     "Langue des relevés : à l'import, l'appli reconnaît la langue du document (français, anglais, allemand, espagnol, italien, néerlandais, portugais) et te la montre dans « À valider ». Tu la confirmes ou tu la corriges ; une fois confirmée, les mots de cette langue servent à classer les opérations (Salary, Rent, Miete…)",
     "Glisse un relevé n'importe où dans la fenêtre (accueil, budget…) : il est importé, et la fenêtre d'import montre tout de suite le budget du mois qu'il couvre (entrées, dépenses, reste, postes où l'argent est parti) avec un bouton « Voir mon budget »",
@@ -79,14 +82,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.2/mes-finances-0.37.2-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.2/mes-finances-0.37.2-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.2/mes-finances-0.37.2-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.4/mes-finances-0.37.4-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.4/mes-finances-0.37.4-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.4/mes-finances-0.37.4-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "bcdecf0e8beaf9b470dfcbe755497cf47a6cf5c77fb2eb218d4326b5f619cca2",
-    "windows": "884fe0969440c4fde9f4f61ef6064cb7bd3c8ce63b06f10928ea56e87ea0802d",
-    "mac-apple": "bcdecf0e8beaf9b470dfcbe755497cf47a6cf5c77fb2eb218d4326b5f619cca2"
+    "mac-intel": "f7e8f5d3decd268ba565164244e7b0158735ee481d334b6bb538f29b80a7261e",
+    "windows": "cabf6d03f4697ae56ea0b8a8ec914e5c946d89c60db7802034591c3324773a1b",
+    "mac-apple": "f7e8f5d3decd268ba565164244e7b0158735ee481d334b6bb538f29b80a7261e"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
