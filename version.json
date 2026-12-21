@@ -1,7 +1,24 @@
 {
-  "version": "0.37.4",
-  "date": "2026-12-20",
+  "version": "0.41.0",
+  "date": "2026-12-21",
   "notes": [
+    "Affichage revu page par page (grand écran, fenêtre moyenne, téléphone) : dans une fenêtre moyenne, le menu ne s'empile plus au-dessus de la page, il se replie en icônes ; les pilules « Rechercher » et « Importer » restent côte à côte ; le tableau des opérations tient dans la largeur ; les champs « Virements de tes parents » ne sont plus blancs ; les pastilles de compteur restent visibles sur l'onglet ouvert ; sur téléphone, « Objectifs » est aligné avec les autres rubriques, l'onglet ouvert de chaque page reste visible, « 7 j / 1 mois » des placements n'est plus coupé, les choix des virements à confirmer et la case « Imposition commune » se rangent proprement ; en anglais, les noms des rubriques et le bandeau des données d'exemple sont traduits",
+    "Prévenu quand une mise à jour sort : l'appli regarde à l'ouverture puis toutes les 6 heures. Une alerte apparaît dans la cloche (un clic montre les nouveautés et le bouton « Installer et relancer »), et une notification du Mac ou de Windows s'affiche une fois par version. Rien n'est installé sans ton clic. À couper ou rallumer dans Réglages › Données et application",
+    "Comment c'est calculé ? Un petit « ? » à côté des grands chiffres du Budget (revenus, dépenses, épargne réelle, taux d'épargne, reste à dépenser) ouvre l'opération avec tes montants : par exemple Revenus 2 450 € − Dépenses 1 391 € = Épargne réelle 1 059 €",
+    "D'où vient chaque euro (Budget › Cashflow) : tout ce qui est entré (revenus, puis les autres entrées à part), tout ce qui est sorti (besoins, envies, à classer, mis de côté) et ce qui reste sur tes comptes courants, au centime près",
+    "Épargne réelle du mois expliquée : ce que tu as gardé de tes revenus, dont la part mise sur tes livrets et placements et la part restée sur ton compte courant ; si tu as versé plus que tu n'as épargné, l'appli le dit",
+    "Écart de solde expliqué : quand le solde d'un relevé ne tombe pas juste, « À valider » montre d'où l'écart peut venir (une ligne lue dans le mauvais sens, lue deux fois, comptée sur le relevé voisin, un petit arrondi, une opération non lue de ce montant…) ; « C'est ça » reprend la phrase comme explication",
+    "Salaire déclaré contre salaire reçu (Moi › Mon parcours) : les primes, le 13e mois et l'intéressement sont mis à part, la moyenne reçue est celle du salaire seul, et le « ? » montre le détail mois par mois",
+    "Patrimoine net détaillé (Patrimoine › Vue d'ensemble, et le « ? » à côté du chiffre, aussi sur l'accueil) : soldes de tes comptes + titres et placements + biens − dettes − argent gardé pour tes proches = patrimoine net ; les avances entre proches (on te doit, tu dois) sont rappelées à part, hors du net",
+    "Placements : « Ce que tes placements t'ont rapporté » sépare l'argent versé, les plus-values latentes (pas encore encaissées), les plus-values réalisées (ventes), les dividendes et les intérêts, pour tous les placements ou par enveloppe",
+    "Reste à vivre et rythme par jour (Budget › Répartition) : revenus − charges fixes (tes prélèvements récurrents), puis ce que tu dépenses par jour pour la vie courante, face au rythme possible sans entamer ton épargne visée",
+    "Courbes plus fluides : en changeant de période (mois, 30 jours, 6 mois…), la courbe se transforme en douceur au lieu de sauter ; au survol ou au doigt, le point glisse le long de la courbe ; la première fois, la courbe se trace de gauche à droite. Les graphiques du budget, du patrimoine et des placements glissent eux aussi vers leurs nouvelles valeurs au lieu de se redessiner. Si ton ordinateur demande moins d'animations (réglage d'accessibilité), rien ne bouge",
+    "Mode discret : l'œil sous le menu (sur téléphone, à côté du rond de ton profil) cache tous tes montants d'un clic, graphiques compris (•••• €). Pratique pour ouvrir l'appli devant quelqu'un ou partager ton écran. Un autre clic les remontre, et l'appli s'en souvient",
+    "Opérations : nouveau bouton « Filtres » pour ne voir que les dépenses ou les entrées, un montant entre deux valeurs, un compte, un poste ou les opérations sans poste précis. « Enregistrer ce filtre » le garde avec un nom ; il apparaît en haut de la liste et un clic suffit pour le rappeler",
+    "Bilans PDF en un clic : dans Budget › Résumé, « Bilan du mois en PDF » et « Bilan de l'année en PDF » ; dans Documents › Bilans et export, le bilan de n'importe quel mois en plus de celui de l'année",
+    "Sauvegarde complète : Réglages › Données et application › « Télécharger une sauvegarde complète » donne un seul fichier « .mesfinances » avec tes comptes, tes réglages et tous tes relevés, toujours chiffré. La sauvegarde automatique vers Google Drive fait maintenant ce fichier complet",
+    "Restaurer sur un nouvel ordinateur : sur l'écran de connexion, « Restaurer une sauvegarde », choisis le fichier et entre ton mot de passe (ou ton code de secours). Tout revient tel quel ; s'il y a déjà des données sur l'ordinateur, la sauvegarde arrive dans un profil à part, sans rien écraser",
+    "Finitions : thème clair « Blanc épuré » au choix dans Moi › Réglages › Langue et apparence (trois vignettes : Sombre, Clair, Comme l'ordinateur) ; les pages vides disent quoi faire, avec un bouton ; une page qui ne se charge pas affiche « Réessayer » et les erreurs sont écrites en mots simples ; sur téléphone, chiffres clés par deux, boutons à la taille du doigt, rien ne déborde ; l'anglais traduit aussi les nouveautés des dernières versions",
     "Argent de tes parents : dans Entre proches › Argent gardé, note une fois le nom de tes parents tel qu'il apparaît sur tes relevés. L'appli trie leurs virements : ce qui est parti sur un livret (directement ou dans les 10 jours) est proposé en « Argent gardé » pour eux ; ce qui est resté sur ton compte courant (loyer, courses…) est proposé en « Aide de mes parents », à toi. Tu acceptes ligne par ligne ou tout d'un coup",
     "Patrimoine : l'argent gardé pour tes proches a sa propre ligne « Argent de tes proches », avec le montant de chacun ; tes comptes gardent leur vrai solde. Que cet argent soit sur un livret ou investi, il est retiré une seule fois, et en entier",
     "Correction : « Tu gardes » ne s'affiche plus en négatif quand de l'argent est rendu sans montant de départ noté ; l'appli indique les euros « sortis de trop » et t'invite à noter le montant de départ",
@@ -82,14 +99,14 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.4/mes-finances-0.37.4-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.4/mes-finances-0.37.4-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.37.4/mes-finances-0.37.4-mac-intel.dmg"
+    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.41.0/mes-finances-0.41.0-mac-intel.dmg",
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.41.0/mes-finances-0.41.0-windows.exe",
+    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.41.0/mes-finances-0.41.0-mac-intel.dmg"
   },
   "empreintes": {
-    "mac-intel": "f7e8f5d3decd268ba565164244e7b0158735ee481d334b6bb538f29b80a7261e",
-    "windows": "cabf6d03f4697ae56ea0b8a8ec914e5c946d89c60db7802034591c3324773a1b",
-    "mac-apple": "f7e8f5d3decd268ba565164244e7b0158735ee481d334b6bb538f29b80a7261e"
+    "mac-intel": "8fd3314e43928197d791a8efcf860f0b5b39b5a3d67a1694643aca380eab2672",
+    "windows": "2704ede32b065ce2e598223548ac0faf370f2578ed044bbd6756d7eedfc69e0d",
+    "mac-apple": "8fd3314e43928197d791a8efcf860f0b5b39b5a3d67a1694643aca380eab2672"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
