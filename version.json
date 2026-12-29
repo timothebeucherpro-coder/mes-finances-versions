@@ -1,7 +1,11 @@
 {
-  "version": "0.41.0",
-  "date": "2026-12-21",
+  "version": "0.44.0",
+  "date": "2026-12-29",
   "notes": [
+    "Pose ta question : la bulle en haut à droite (sur téléphone, « Plus » ou « Rechercher ») répond à partir de tes relevés : « Combien chez Carrefour cette année ? », « Puis-je dépenser 150 € ? », « Est-ce que je dépense plus que le mois dernier ? », « Combien mon père m'a versé ? ». Chaque réponse montre le détail du calcul. Pas d'IA, rien n'est envoyé sur internet. En français seulement",
+    "Calendrier des prélèvements (Budget › Prélèvements) : la case d'aujourd'hui est entourée d'un trait rouge, et le nombre de prélèvements du jour se lit de nouveau",
+    "Classement : quelques marchands écrits dans l'appli pour tout le monde deviennent des règles de ton compte. Tu les vois avec tes autres règles et tu peux les supprimer ; tes opérations gardent leur poste",
+    "Import : un gros relevé en cours de lecture ne bloque plus le reste de l'appli",
     "Affichage revu page par page (grand écran, fenêtre moyenne, téléphone) : dans une fenêtre moyenne, le menu ne s'empile plus au-dessus de la page, il se replie en icônes ; les pilules « Rechercher » et « Importer » restent côte à côte ; le tableau des opérations tient dans la largeur ; les champs « Virements de tes parents » ne sont plus blancs ; les pastilles de compteur restent visibles sur l'onglet ouvert ; sur téléphone, « Objectifs » est aligné avec les autres rubriques, l'onglet ouvert de chaque page reste visible, « 7 j / 1 mois » des placements n'est plus coupé, les choix des virements à confirmer et la case « Imposition commune » se rangent proprement ; en anglais, les noms des rubriques et le bandeau des données d'exemple sont traduits",
     "Prévenu quand une mise à jour sort : l'appli regarde à l'ouverture puis toutes les 6 heures. Une alerte apparaît dans la cloche (un clic montre les nouveautés et le bouton « Installer et relancer »), et une notification du Mac ou de Windows s'affiche une fois par version. Rien n'est installé sans ton clic. À couper ou rallumer dans Réglages › Données et application",
     "Comment c'est calculé ? Un petit « ? » à côté des grands chiffres du Budget (revenus, dépenses, épargne réelle, taux d'épargne, reste à dépenser) ouvre l'opération avec tes montants : par exemple Revenus 2 450 € − Dépenses 1 391 € = Épargne réelle 1 059 €",
@@ -99,14 +103,10 @@
     "Placements regroupés par enveloppe, sauvegarde automatique chiffrée dans ton Google Drive"
   ],
   "telechargements": {
-    "mac-intel": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.41.0/mes-finances-0.41.0-mac-intel.dmg",
-    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.41.0/mes-finances-0.41.0-windows.exe",
-    "mac-apple": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.41.0/mes-finances-0.41.0-mac-intel.dmg"
+    "windows": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases/download/v0.44.0/mes-finances-0.44.0-windows.exe"
   },
   "empreintes": {
-    "mac-intel": "8fd3314e43928197d791a8efcf860f0b5b39b5a3d67a1694643aca380eab2672",
-    "windows": "2704ede32b065ce2e598223548ac0faf370f2578ed044bbd6756d7eedfc69e0d",
-    "mac-apple": "8fd3314e43928197d791a8efcf860f0b5b39b5a3d67a1694643aca380eab2672"
+    "windows": "9ad7f41fdc28941f348ddfca8ac4bed8d00ef9f2b5f1a855c067e2debce6707a"
   },
   "page": "https://github.com/timothebeucherpro-coder/mes-finances-versions/releases"
 }
