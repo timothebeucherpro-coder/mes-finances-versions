@@ -1,6 +1,6 @@
 {
   "version": "0.44.0",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "notes": [
     "Pose ta question : la bulle en haut à droite (sur téléphone, « Plus » ou « Rechercher ») répond à partir de tes relevés : « Combien chez Carrefour cette année ? », « Puis-je dépenser 150 € ? », « Est-ce que je dépense plus que le mois dernier ? », « Combien mon père m'a versé ? ». Chaque réponse montre le détail du calcul. Pas d'IA, rien n'est envoyé sur internet. En français seulement",
     "Calendrier des prélèvements (Budget › Prélèvements) : la case d'aujourd'hui est entourée d'un trait rouge, et le nombre de prélèvements du jour se lit de nouveau",
